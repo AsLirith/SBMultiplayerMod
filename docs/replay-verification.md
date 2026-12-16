@@ -9,7 +9,7 @@ This is the second step of the [time checks](hosting.md#time-checks): the server
 replays them with the game itself, which the server can't do.
 
 It uses the replay test harness that ships with the game (the one its developers use): no Steam, no audio, no visible
-window, 100 updates per drawn frame (a 30 s run takes about 3 s, game start included). The multiplayer mod stays off.
+window, 100 updates per drawn frame (a 30 s run takes about 3 s, game start included). STUNTNET's multiplayer stays off.
 A display and a graphics card are still needed (the window is hidden, not headless).
 
 ## Usage

@@ -1,4 +1,4 @@
-# Hosting a server
+# Hosting a STUNTNET server
 
 ## The quick way: host from the game
 

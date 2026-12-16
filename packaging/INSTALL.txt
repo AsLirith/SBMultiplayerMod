@@ -1,8 +1,10 @@
-SBMultiplayer - unofficial multiplayer mod for STUNTBOOST
+STUNTNET (formerly SBMultiplayer) - unofficial multiplayer mod for STUNTBOOST
+The files keep the SBMultiplayer name.
 ==========================================================
 
-! While the mod is loaded, the game does NOT save any time, neither online nor locally.
-  To uninstall, just remove the Steam launch option.
+Your times still count: with the agreement of STUNTBOOST's developers, runs made with the mod
+are uploaded to the official leaderboards and saved as personal records (not in Hide and Seek).
+Turn it off in F8 > Settings > Interface. To uninstall, just remove the Steam launch option.
 
 1) Copy the "SBMultiplayer" folder into the game folder
    (Steam > STUNTBOOST > right click > Manage > Browse local files).

@@ -1,6 +1,8 @@
-# SBMultiplayer
+# STUNTNET
 
-Unofficial multiplayer mod for [STUNTBOOST](https://store.steampowered.com/app/2999500/STUNTBOOST/). Ride the same map at the same time as other players, see them as ghosts (no collisions), and race for the best time, play rounds, cups and eliminations, or a game of hide and seek.
+*Formerly SBMultiplayer, renamed by a community vote. The files keep the SBMultiplayer name, so nothing changes in your installation.*
+
+**STUNTNET** is an unofficial multiplayer mod for [STUNTBOOST](https://store.steampowered.com/app/2999500/STUNTBOOST/). Ride the same map at the same time as other players, see them as ghosts (no collisions), and race for the best time, play rounds, cups and eliminations, or a game of hide and seek.
 
 Works on Linux (native version of the game) and Windows.
 
@@ -44,7 +46,7 @@ Works on Linux (native version of the game) and Windows.
 ## Installation
 
 1. Copy the `SBMultiplayer-<version>.zip` from the latest [release](../../releases/latest) into the game folder <br> (Steam > STUNTBOOST > right click > Manage > Browse local files).
-3. Start the game. The game's "modded" notice shows "SBMultiplayer" with its version: the mod is loaded.
+3. Start the game. The game's "modded" notice shows "SBMultiplayer" (the mod's file name) with its version: the mod is loaded.
 
 **Updating**: copy the latest [release zip](../../releases/latest) into the game folder again. Your settings are kept. Since 0.19.0, newer versions play with older ones: a feature the other side doesn't have yet is simply hidden.
 
