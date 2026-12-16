@@ -97,7 +97,7 @@ internal static class LeaderboardUploads
             {
                 return UI.Tr.IncompatibleNotice(UI.MultiplayerMenu.Version);
             }
-            string mod = $"SBMultiplayer v{UI.MultiplayerMenu.Version}";
+            string mod = $"STUNTNET v{UI.MultiplayerMenu.Version}";
             ModConfig cfg = ModConfig.Current;
             if (!cfg.SubmitToLeaderboards)
             {
@@ -125,7 +125,7 @@ internal static class LeaderboardUploads
         catch (Exception e)
         {
             ModLog.Error("Leaderboard upload check", e);
-            return $"mod: SBMultiplayer v{UI.MultiplayerMenu.Version}"; // in doubt, keep the run off the leaderboards
+            return $"mod: STUNTNET v{UI.MultiplayerMenu.Version}"; // in doubt, keep the run off the leaderboards
         }
     }
 

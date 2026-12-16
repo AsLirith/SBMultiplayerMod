@@ -48,7 +48,7 @@ internal static class HostedServer
             {
                 options.AdminPassword = Convert.ToHexString(RandomNumberGenerator.GetBytes(12));
             }
-            if (options.ServerName == "SBMultiplayer server")
+            if (options.ServerName is "STUNTNET server" or "SBMultiplayer server") // default name (old one before 1.4.1)
             {
                 options.ServerName = $"{MultiplayerClient.Instance.PlayerName}'s game";
             }

@@ -10,7 +10,7 @@ namespace SBMultiplayer.Server;
 public sealed class ServerOptions
 {
     /// <summary>Name shown to players (reserved for a future server browser).</summary>
-    public string ServerName { get; set; } = "SBMultiplayer server";
+    public string ServerName { get; set; } = "STUNTNET server";
 
     public int Port { get; set; } = ProtocolInfo.DefaultPort;
 
@@ -148,7 +148,7 @@ public sealed class ServerOptions
         static string J(string v) => JsonSerializer.Serialize(v, ServerJson.Default.String);
         static string N(double v) => v.ToString(System.Globalization.CultureInfo.InvariantCulture);
         string text = Template
-            .Replace("\"ServerName\": \"SBMultiplayer server\"", $"\"ServerName\": {J(ServerName)}")
+            .Replace("\"ServerName\": \"STUNTNET server\"", $"\"ServerName\": {J(ServerName)}")
             .Replace("\"Port\": 24800", $"\"Port\": {Port}")
             .Replace("\"MaxPlayers\": 32", $"\"MaxPlayers\": {MaxPlayers}")
             .Replace("\"Password\": \"\"", $"\"Password\": {J(Password)}")
@@ -180,10 +180,10 @@ public sealed class ServerOptions
 
     /// <summary>Commented configuration template, written by <c>--init-config</c>.</summary>
     public const string Template = """
-        // SBMultiplayer server configuration. Comments (//) are allowed.
+        // STUNTNET server configuration. Comments (//) are allowed.
         // Start the server with: dotnet SBMultiplayer.Server.dll --config server.json
         {
-          "ServerName": "SBMultiplayer server",
+          "ServerName": "STUNTNET server",
 
           // UDP port (forward it on your router to accept players from the internet).
           "Port": 24800,

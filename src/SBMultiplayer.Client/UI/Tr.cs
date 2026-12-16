@@ -39,7 +39,7 @@ internal static class Tr
         : $"{n} other player{(n > 1 ? "s" : "")}";
 
     // ---------- Menu ----------
-    public static string MenuTitle(string version) => T($"Multiplayer  (SBMultiplayer v{version})", $"Multijoueur  (SBMultiplayer v{version})");
+    public static string MenuTitle(string version) => T($"Multiplayer  (STUNTNET v{version})", $"Multijoueur  (STUNTNET v{version})");
     public static string ServerField => T("Server (address:port)", "Serveur (adresse:port)");
     public static string RoomCodeField => T("SBLB lobby code", "Code de lobby SBLB");
     public static string RoomPasswordField => T("Password (optional)", "Mot de passe (facultatif)");
@@ -700,8 +700,8 @@ internal static class Tr
     public static string AdminHunterRandom => T("The next hunter will be random", "Le prochain chasseur sera tiré au hasard");
 
     public static string IncompatibleNotice(string version) =>
-        T($"SBMultiplayer v{version}: incompatible with this game version, update the mod",
-          $"SBMultiplayer v{version} : incompatible avec cette version du jeu, mets le mod à jour");
+        T($"STUNTNET v{version}: incompatible with this game version, update the mod",
+          $"STUNTNET v{version} : incompatible avec cette version du jeu, mets le mod à jour");
 
     // ---------- Host a game ----------
     public static string HostSection => T("Host a game", "Héberger une partie");
